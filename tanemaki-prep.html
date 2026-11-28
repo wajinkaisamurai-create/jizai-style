@@ -64,8 +64,8 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
 @media(max-width:760px){
 .header nav{padding:13px 20px;}
-.nav-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(247,242,231,.97);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:80px;padding-bottom:40px;gap:0;z-index:1000;overflow-y:auto;}
-.nav-menu.open{display:flex;}
+.nav-menu{display:flex;position:fixed;top:0;right:0;left:auto;bottom:0;width:min(78vw,320px);background:rgba(247,242,231,.98);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:76px;padding-bottom:32px;gap:0;z-index:1000;overflow-y:auto;border-left:1px solid #ddd2b8;box-shadow:-4px 0 24px rgba(29,42,74,.18);transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;}
+.nav-menu.open{transform:none;visibility:visible;}
 .nav-toggle{display:flex;}
 .nav-item{font-size:.88rem;letter-spacing:.22em;padding:14px 0;width:100%;text-align:center;border-bottom:1px solid rgba(75,47,31,.08);}
 .nav-item:first-child{border-top:1px solid rgba(75,47,31,.08);}
@@ -115,7 +115,7 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 }
 html.js .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease;}
 html.js .reveal.visible{opacity:1;transform:translateY(0);}
-@media (prefers-reduced-motion: reduce){html.js .reveal{transition:none;}}
+@media (prefers-reduced-motion: reduce){html.js .reveal{transition:none;}.nav-menu{transition:none;}}
 </style>
 </head>
 <body>
