@@ -12,36 +12,36 @@
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
---paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7;
+--paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7; --shu:#9e3b2e;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--paper);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.9;font-size:16px;}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px;}
-section{padding:44px 0;}
+section{padding:96px 0;}
 h2{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:26px;color:var(--navy);line-height:1.5;margin-bottom:20px;}
 h3{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;color:var(--navy);line-height:1.5;}
 p{margin-bottom:14px;}
 a{color:var(--navy);}
-.hero{padding:124px 0 8px;text-align:center;}
+.hero{padding:88px 0 8px;text-align:center;}
 .hero .pre{color:var(--gold);font-weight:bold;letter-spacing:.12em;font-size:15px;}
 .hero h1{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:32px;color:var(--navy);line-height:1.45;margin:14px 0 10px;}
 .hero .sub{font-size:16px;}
 .btn{display:block;max-width:420px;margin:26px auto 6px;background:var(--navy);color:#fff;text-align:center;text-decoration:none;font-weight:bold;font-size:18px;padding:16px 20px;border-radius:999px;}
 
 .btn.sub{background:transparent;color:var(--navy);border:2px solid var(--navy);margin-top:14px;}.btn-note{text-align:center;font-size:13px;color:#666;}
-.box{background:var(--card);border-radius:12px;padding:24px 22px;box-shadow:0 2px 10px rgba(29,42,74,.06);}
+.box{background:var(--card);border:1px solid #ddd2b8;border-radius:2px;padding:24px 22px;}
 .box.gold{border:2px solid var(--gold);box-shadow:none;}
-table.menu{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;}
+table.menu{width:100%;border-collapse:collapse;background:var(--card);border-radius:2px;overflow:hidden;}
 table.menu th,table.menu td{padding:13px 16px;border-bottom:1px solid #eee5d0;text-align:left;font-size:15px;}
 table.menu tr:last-child th,table.menu tr:last-child td{border-bottom:none;}
 table.menu td.price{text-align:right;font-weight:bold;color:var(--gold);white-space:nowrap;}
 .elements{display:grid;gap:10px;}
 @media(min-width:640px){.elements{grid-template-columns:1fr 1fr;}}
-.el{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:10px 16px;font-size:15px;}
+.el{background:var(--card);border-left:4px solid var(--gold);border-radius:2px;padding:10px 16px;font-size:15px;}
 .el b{color:var(--navy);}
 .cards{display:grid;gap:18px;}
 @media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr);}}
-.card{background:var(--card);border-radius:12px;padding:20px 18px;box-shadow:0 2px 10px rgba(29,42,74,.08);}
+.card{background:var(--card);border-radius:2px;padding:20px 18px;}
 .card h3{font-size:18px;margin-bottom:4px;}
 .card .price{color:var(--gold);font-weight:bold;font-size:17px;margin-bottom:8px;}
 .card p{font-size:14px;margin:0;}
@@ -63,32 +63,32 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
 @media(max-width:760px){
 .header nav{padding:13px 20px;}
-.nav-menu{display:flex;position:fixed;top:0;right:0;left:auto;bottom:0;width:min(78vw,320px);background:rgba(247,242,231,.98);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:76px;padding-bottom:32px;gap:0;z-index:1000;overflow-y:auto;border-left:1px solid #ddd2b8;box-shadow:-4px 0 24px rgba(29,42,74,.18);transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;}
+.nav-menu{display:flex;position:fixed;top:0;right:0;left:auto;bottom:0;width:min(78vw,320px);background:rgba(247,242,231,.98);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:76px;padding-bottom:32px;gap:0;z-index:1000;overflow-y:auto;border-left:1px solid #ddd2b8;box-shadow:-4px 0 24px rgba(43,43,38,.18);transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;}
 .nav-menu.open{transform:none;visibility:visible;}
 .nav-toggle{display:flex;}
-.nav-item{font-size:.88rem;letter-spacing:.22em;padding:14px 0;width:100%;text-align:center;border-bottom:1px solid rgba(75,47,31,.08);}
-.nav-item:first-child{border-top:1px solid rgba(75,47,31,.08);}
+.nav-item{font-size:.88rem;letter-spacing:.22em;padding:14px 0;width:100%;text-align:center;border-bottom:1px solid rgba(43,43,38,.10);}
+.nav-item:first-child{border-top:1px solid rgba(43,43,38,.10);}
 }
 .footer-nav{display:flex;justify-content:center;gap:24px;margin-bottom:32px;flex-wrap:wrap;}
 .footer-nav a{font-size:12px;color:#77705f;letter-spacing:.1em;text-decoration:none;}
 .copyright{font-size:11px;color:#99917c;letter-spacing:.15em;}
-.page-img{width:100%;height:auto;border-radius:12px;display:block;}
-.hero-img{margin-top:26px;box-shadow:0 4px 18px rgba(29,42,74,.12);}
+.page-img{width:100%;height:auto;border-radius:2px;display:block;}
+.hero-img{margin-top:26px;}
 .sheet-img{margin-top:18px;border:1px solid #eee5d0;}
 .oracle-img{max-width:480px;margin:0 auto 20px;}
 .face-img{width:170px;height:auto;margin:6px auto 14px;display:block;}
 .tea-bg{background:linear-gradient(rgba(247,242,231,.76),rgba(247,242,231,.80)),url('images/passcode-tea-bg.jpg') center/cover no-repeat;}
 .hero .tagline{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:19px;color:var(--gold);letter-spacing:.1em;margin:4px 0 10px;font-weight:600;}
-.cycle-img{display:block;width:100%;max-width:560px;margin:18px auto 4px;border-radius:10px;box-shadow:0 4px 18px rgba(31,42,68,.15);}
+.cycle-img{display:block;width:100%;max-width:560px;margin:18px auto 4px;border-radius:2px;}
 .sns{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px auto 0;width:100%;}
 .btn-sub{display:inline-block;border:2px solid var(--navy, #1d2a4a);color:var(--navy, #1d2a4a);background:transparent;text-align:center;text-decoration:none;font-weight:bold;font-size:15px;padding:9px 26px;border-radius:999px;}
 .voices{display:grid;gap:12px;margin-top:6px;}
 @media(min-width:640px){.voices{grid-template-columns:1fr 1fr;}}
-.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:14px 18px;box-shadow:0 2px 8px rgba(29,42,74,.06);}
+.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:2px;padding:14px 18px;}
 .vcard p{margin:0;font-size:15px;}
 .vcard .who{font-size:13px;color:#666;margin-top:6px;}
 @media(min-width:640px){.cards.menu{grid-template-columns:repeat(2,1fr);}}
-.eventbox{border:2px solid var(--gold);background:var(--card);border-radius:12px;padding:24px 22px;margin-bottom:26px;}
+.eventbox{border:2px solid var(--gold);background:var(--card);border-radius:2px;padding:24px 22px;margin-bottom:26px;}
 .eventbox h3{margin-top:0;}
 .eventbox .btn{margin-top:18px;margin-bottom:2px;}
 .stagemap{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:18px 0 8px;background:var(--card);border:1px solid #eee5d0;border-radius:12px;padding:16px 18px;}
@@ -104,7 +104,7 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .nav-item,.footer-nav a{font-family:"Noto Sans JP",sans-serif;}
 .nav-brand{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:#1c1a16;line-height:1.25;}
 .nav-brand span{font-family:"Cormorant Garamond",serif;color:#7a6248;}
-.header{background:rgba(245,242,236,0.92);border-bottom:1px solid rgba(75,47,31,0.18);box-shadow:0 1px 0 rgba(75,47,31,0.08);}
+.header{background:rgba(245,242,236,0.92);border-bottom:1px solid rgba(43,43,38,0.18);box-shadow:0 1px 0 rgba(43,43,38,0.08);}
 .header nav{max-width:1180px;margin:0 auto;box-sizing:border-box;}
 @media(max-width:760px){
 .nav-brand{font-size:13px;letter-spacing:0.18em;color:rgba(28,26,22,0.9);max-width:calc(100vw - 84px);}
@@ -112,9 +112,7 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .header nav{min-height:58px;padding:11px 18px;}
 .header{background:rgba(245,242,236,0.9);}
 }
-html.js .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease;}
-html.js .reveal.visible{opacity:1;transform:translateY(0);}
-@media (prefers-reduced-motion: reduce){html.js .reveal{transition:none;}.nav-menu{transition:none;}}
+@media (prefers-reduced-motion: reduce){.nav-menu{transition:none;}}
 
 .history{width:100%;border-collapse:collapse;margin-top:10px;}
 .history th,.history td{padding:10px 8px;border-bottom:1px solid #e3d9c2;text-align:left;vertical-align:top;line-height:1.8;}
@@ -129,6 +127,14 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 .oval-photo{display:block;width:min(300px,72vw);aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:50%;margin:22px auto 6px;box-shadow:0 4px 18px rgba(29,42,74,.14);}
 .flow-step{margin-bottom:12px;}
 .flow-step strong{color:var(--navy);}
+
+/* ===== 新デザイン（2026-12-04 デザイン計画） ===== */
+.here-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--shu);margin-right:7px;vertical-align:2px;}
+.hero{position:relative;}
+.hero-side{position:absolute;top:112px;right:36px;display:flex;flex-direction:column;align-items:center;gap:16px;}
+.v-text{writing-mode:vertical-rl;font-size:14px;letter-spacing:.42em;color:var(--navy);}
+.seal{display:flex;align-items:center;justify-content:center;width:27px;height:27px;background:var(--shu);color:#fff;font-size:15px;border-radius:2px;line-height:1;}
+@media(max-width:640px){.hero-side{right:16px;top:100px;}.v-text{font-size:12px;}.hero .wrap{padding-right:64px;}}
 </style>
 </head>
 <body>
@@ -144,7 +150,7 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 <a href="index.html" class="nav-item">トップ</a>
 <a href="about.html" class="nav-item">目指すところ</a>
 <a href="sokudo.html" class="nav-item">息道</a>
-<a href="tate.html" class="nav-item" style="color: var(--gold);">殺陣道場</a>
+<a href="tate.html" class="nav-item" style="color: var(--gold);"><span class="here-dot"></span>殺陣道場</a>
 <a href="tea.html" class="nav-item">テーブル茶道</a>
 <a href="passcode.html" class="nav-item">口伝数秘術</a>
 <a href="profile.html" class="nav-item">代表紹介</a>
@@ -153,66 +159,66 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 </nav>
 </header>
 <header class="hero">
+  <div class="hero-side"><span class="v-text">すべては呼吸へと還る</span><span class="seal">倭</span></div>
   <div class="wrap">
-    <p class="pre">TATE DOJO</p>
-    <h1>殺陣道場</h1>
-    <p class="sub">福和倭迅会は、2019年に殺陣団体として設立しました。その中心にあるのが、この殺陣道場です。</p>
+        <h1>殺陣道場</h1>
+    <p class="sub">福和倭迅会は、2019年に殺陣団体として設立しました。<br>その中心にあるのが、この殺陣道場です。</p>
     <img class="page-img hero-img" src="images/Image13.png" alt="殺陣道場のキービジュアル">
   </div>
 </header>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>殺陣とは</h2>
     <p>時代劇の剣戟シーンをはじめ、舞台や映像の世界で戦いの様を見せるためのお芝居全般を指します。</p>
-    <p>殺陣は、一人では成立しません。相手がいて、距離があり、間があり、呼吸がある。これらすべてが噛み合ったとき、初めて「場」が成立します。ただ技を並べるだけでは成り立たず、相手と空間を感じながら、その場を全員で創り上げる。勝負のためではなく、魅せるための芸術の技法です。</p>
-    <p>刀は、御神体です。抜き方も大切にしますが、それ以上に、納め方を大切にしています。倒すためではなく、守るために扱い、できれば、抜かないことが最善です。侍は守るためにいる存在で、主君のため、守りたい思想のためであれば命をかけて闘いますが、無益な争いはしません。舞台の上でも、それぞれにとっての正義がぶつかり、引くに引けなくなったときに、初めて抜く。そういう構成を大切にしています。この考え方が、倭迅会の殺陣の根底にあります。</p>
+    <p>殺陣は、一人では成立しません。<br>相手がいて、距離があり、間があり、呼吸がある。<br>これらすべてが噛み合ったとき、初めて「場」が成立します。<br>ただ技を並べるだけでは成り立たず、相手と空間を感じながら、その場を全員で創り上げる。<br>勝負のためではなく、魅せるための芸術の技法です。</p>
+    <p>刀は、御神体です。<br>抜き方も大切にしますが、それ以上に、納め方を大切にしています。<br>倒すためではなく、守るために扱い、できれば、抜かないことが最善です。<br>侍は守るためにいる存在で、主君のため、守りたい思想のためであれば命をかけて闘いますが、無益な争いはしません。<br>舞台の上でも、それぞれにとっての正義がぶつかり、引くに引けなくなったときに、初めて抜く。<br>そういう構成を大切にしています。<br>この考え方が、倭迅会の殺陣の根底にあります。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>倭迅会の殺陣の考え方（自在流）</h2>
-    <p>殺陣に流派をつけることは、もともと考えていませんでした。流派を固定すると、小さな世界になってしまいます。だから、一つの流派にこだわらず、その時々に色々なことへ対応できるよう、自分の色を固定しないでおく。そのうえで、自分のものにしたいと感じたポイントだけを、こだわりとして取り入れます。そんな自由自在な殺陣でありたいという思いから、名乗るのであれば『自在流』と言うようになりました。これは、主宰の福田ひろしが目指してきたスタンスです。</p>
+    <p>殺陣に流派をつけることは、もともと考えていませんでした。<br>流派を固定すると、小さな世界になってしまいます。<br>だから、一つの流派にこだわらず、その時々に色々なことへ対応できるよう、自分の色を固定しないでおく。<br>そのうえで、自分のものにしたいと感じたポイントだけを、こだわりとして取り入れます。<br>そんな自由自在な殺陣でありたいという思いから、名乗るのであれば『自在流』と言うようになりました。<br>これは、主宰の福田ひろしが目指してきたスタンスです。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>得られる三つの変化</h2>
     <div class="cards">
     <div class="card">
       <h3>軸の通った動き</h3>
-      <p>刀という「外側の軸」を扱うことで、自らの正中線が自覚されます。一挙手一投足に説得力が生まれます。</p>
+      <p>刀という「外側の軸」を扱うことで、自らの正中線が自覚されます。<br>一挙手一投足に説得力が生まれます。</p>
     </div>
     <div class="card">
       <h3>間を読む感覚</h3>
-      <p>殺陣は、相手との呼吸、間合い合わせの連続です。言葉になる前の気配を感じ取り、落ち着いて動く感覚が育ちます。</p>
+      <p>殺陣は、相手との呼吸、間合い合わせの連続です。<br>言葉になる前の気配を感じ取り、落ち着いて動く感覚が育ちます。</p>
     </div>
     <div class="card">
       <h3>場に立つ身体</h3>
-      <p>刀を持ち、声を出し、場に立つ。その経験が、日常の立ち居振る舞いを根本から変えます。</p>
+      <p>刀を持ち、声を出し、場に立つ。<br>その経験が、日常の立ち居振る舞いを根本から変えます。</p>
     </div>
     </div>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>稽古の流れ</h2>
-    <p class="flow-step"><strong>一、呼吸（息）</strong>　すべての始まり。肚で呼吸をし、場と繋がる。</p>
+    <p class="flow-step"><strong>一、呼吸（息）</strong>　すべての始まり。<br>肚で呼吸をし、場と繋がる。</p>
     <p class="flow-step"><strong>二、立ち方（構え）</strong>　重力に抗わず、大地に根を張るように立つ。</p>
     <p class="flow-step"><strong>三、歩き方（運足）</strong>　軸を乱さず、静かに、鋭く移動する足運びを学ぶ。</p>
     <p class="flow-step"><strong>四、振る（刀法）</strong>　腕の力ではなく、身体全体の連動で刀を扱う。</p>
     <p class="flow-step"><strong>五、繋げる（殺陣）</strong>　相手と呼吸を合わせ、一連の流れとして物語を紡ぐ。</p>
-    <p>殺陣は、演じる役の「生」と向き合うことで成立します。倒す・倒される以前に、その役が生きていることを前提にして組み上げます。どう終わるかを考えることは、どう生きるかを考えることに繋がっています。</p>
+    <p>殺陣は、演じる役の「生」と向き合うことで成立します。<br>倒す・倒される以前に、その役が生きていることを前提にして組み上げます。<br>どう終わるかを考えることは、どう生きるかを考えることに繋がっています。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>クラスと料金</h2>
-    <p>目的に合わせて選べる体系をご用意しています。趣味クラスは楽しむためのクラス、初級・中級・上級はプロを目指す人に向けたクラスです。</p>
+    <p>目的に合わせて選べる体系をご用意しています。<br>趣味クラスは楽しむためのクラス、初級・中級・上級はプロを目指す人に向けたクラスです。</p>
     <table class="menu">
       <tr><th>はじめての1日体験</th><td>初回のみ／2時間。実際の稽古会に参加し、呼吸の整えから、立ち方や歩き方、刀の扱い方までの一連の流れを体験します。</td><td class="price">¥2,000</td></tr>
       <tr><th>趣味クラス</th><td>体を動かしたり、趣味として殺陣を楽しみたい方向けのクラスです。月1〜2回の参加が目安。発表会参加も可能。都度払いのみ。</td><td class="price">¥2,500／回</td></tr>
@@ -221,41 +227,41 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
       <tr><th>上級クラス</th><td>本番で通用する技術へ。舞台構成・演出・台本構成・撮影者側のカメラワークまで扱います。</td><td class="price">¥8,000／回<br>4回チケット ¥28,000</td></tr>
       <tr><th>個別レッスン</th><td>2時間の枠で進めます。日時はご相談ください。</td><td class="price">¥10,000</td></tr>
     </table>
-    <p class="note">回数券（4回チケット）は3ヶ月有効です。会場費・交通費・出張費・備品費などが別途必要な場合があります。</p>
+    <p class="note">回数券（4回チケット）は3ヶ月有効です。<br>会場費・交通費・出張費・備品費などが別途必要な場合があります。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>稽古のご案内</h2>
-    <p>現在は月に1〜2回、木曜日に開催しています。日程は月ごとに決まります。次回は12月17日（木）です。会場は、竹松公民館（南足柄市）です。</p>
-    <p>詳しいご案内は、お申し込みの際にご連絡します。見学のご希望も、申し込みフォームから受け付けています。</p>
+    <p>現在は月に1〜2回、木曜日に開催しています。<br>日程は月ごとに決まります。<br>次回は12月17日（木）です。<br>会場は、竹松公民館（南足柄市）です。</p>
+    <p>詳しいご案内は、お申し込みの際にご連絡します。<br>見学のご希望も、申し込みフォームから受け付けています。</p>
     <p>稽古日の設定や出張での対応もご相談いただけます。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>初めての方へ</h2>
-    <p>まずは、体験から。見学だけでも大丈夫です。初めての方も、安心してお越しください。</p>
-    <p>通われている方の多くは、運動経験が少ない方や、刀に触れるのが初めての方々です。「身体が硬いから」「難しそうだから」と思っている方ほど、むしろ向いています。殺陣は、すでに完成した人のためのものではなく、今の状態から始める人のためのものです。</p>
+    <p>まずは、体験から。<br>見学だけでも大丈夫です。<br>初めての方も、安心してお越しください。</p>
+    <p>通われている方の多くは、運動経験が少ない方や、刀に触れるのが初めての方々です。<br>「身体が硬いから」「難しそうだから」と思っている方ほど、むしろ向いています。<br>殺陣は、すでに完成した人のためのものではなく、今の状態から始める人のためのものです。</p>
     <img class="oval-photo" src="images/tate-beginner.jpg" alt="稽古で笑顔を見せる福田ひろし">
-    <p>服装は、動きやすい服装で大丈夫です。お持ちでしたら、帯、浴衣や作務衣などの和装、袴、木刀、竹光があると稽古に参加しやすくなります。数に限りはありますが、レンタルも行っています。</p>
+    <p>服装は、動きやすい服装で大丈夫です。<br>お持ちでしたら、帯、浴衣や作務衣などの和装、袴、木刀、竹光があると稽古に参加しやすくなります。<br>数に限りはありますが、レンタルも行っています。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>出演・指導・団体向け</h2>
-    <p>イベントでの出演、出演者への殺陣指導、団体稽古、観光体験向けプランは、内容により個別のお見積りとなります。会場・人数・目的に合わせて形を考えますので、まずはご相談ください。</p>
+    <p>イベントでの出演、出演者への殺陣指導、団体稽古、観光体験向けプランは、内容により個別のお見積りとなります。<br>会場・人数・目的に合わせて形を考えますので、まずはご相談ください。</p>
     <p style="text-align:center;"><a class="btn sub" href="https://docs.google.com/forms/d/e/1FAIpQLSe0ZiaQnqaGAlT4M50PYZbx06H7WI6jYNyUIxkrdlDVRRrDGg/viewform" target="_blank" rel="noopener">フォームで相談する</a></p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>お申し込み</h2>
-    <p>初回体験・見学のお申し込みは、フォームが便利です。種別で「初回体験」または「見学」をお選びください。クラスのお申し込み・ご相談も、同じフォームから受け付けています。</p>
+    <p>初回体験・見学のお申し込みは、フォームが便利です。<br>種別で「初回体験」または「見学」をお選びください。<br>クラスのお申し込み・ご相談も、同じフォームから受け付けています。</p>
     <p style="text-align:center;"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSe0ZiaQnqaGAlT4M50PYZbx06H7WI6jYNyUIxkrdlDVRRrDGg/viewform" target="_blank" rel="noopener">お申し込みフォーム</a></p>
     <p style="text-align:center;"><a class="btn sub" href="https://lin.ee/tJDJseM" target="_blank" rel="noopener">公式LINEで連絡する</a></p>
   </div>
@@ -295,22 +301,5 @@ if (_toggle && _menu) {
 }
 </script>
 
-<script>
-(function(){
-  var els = document.querySelectorAll('.reveal');
-  function showAll(){ els.forEach(function(el){ el.classList.add('visible'); }); }
-  if(!('IntersectionObserver' in window)){ showAll(); return; }
-  var obs = new IntersectionObserver(function(entries){
-    entries.forEach(function(entry, i){
-      if(entry.isIntersecting){
-        setTimeout(function(){ entry.target.classList.add('visible'); }, i * 120);
-        obs.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.08 });
-  els.forEach(function(el){ obs.observe(el); });
-  setTimeout(showAll, 2500);
-})();
-</script>
 </body>
 </html>
