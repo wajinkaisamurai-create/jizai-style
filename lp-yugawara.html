@@ -21,26 +21,26 @@ p{margin-bottom:14px;}
 .hero-title .date{color:#fff;font-weight:bold;letter-spacing:.05em;text-shadow:0 1px 6px rgba(0,0,0,.5);}
 .hero-title h1{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Shippori Mincho",serif;font-size:32px;color:#fff;line-height:1.35;margin:10px 0 6px;text-shadow:0 1px 8px rgba(0,0,0,.55);}
 .hero-title .sub{color:#fff;font-size:16px;margin:0;text-shadow:0 1px 6px rgba(0,0,0,.5);}
-.hero-body{padding-top:26px;text-align:left;}
+.hero-body{padding-top:26px;text-align:center;}
 .btn{display:block;max-width:420px;margin:26px auto 6px;background:var(--navy);color:#fff;text-align:center;text-decoration:none;font-weight:bold;font-size:18px;padding:16px 20px;border-radius:999px;}
 .btn-note{text-align:center;font-size:13px;color:#666;}
 .sns{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px auto 0;width:100%;}
 .btn-sub{display:inline-block;border:2px solid var(--navy);color:var(--navy);background:transparent;text-align:center;text-decoration:none;font-weight:bold;font-size:15px;padding:9px 26px;border-radius:999px;}
 .ask li{margin:0 0 6px 1.2em;}
-.voice{border:2px solid var(--gold);background:var(--card);border-radius:2px;padding:24px 22px;}
+.voice{border:2px solid var(--gold);background:var(--card);border-radius:12px;padding:24px 22px;}
 .voice.quote{font-size:19px;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;color:var(--navy);}
 .voices{display:grid;gap:12px;margin-top:6px;}
 @media(min-width:640px){.voices{grid-template-columns:1fr 1fr;}}
-.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:2px;padding:14px 18px;}
+.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:12px;padding:14px 18px;}
 .vcard p{margin:0;font-size:15px;}
 .cards{display:grid;gap:18px;}
 @media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr);}}
-.card{background:var(--card);border-radius:2px;overflow:hidden;}
+.card{background:var(--card);border-radius:12px;overflow:hidden;}
 .card img{width:100%;height:180px;object-fit:cover;display:block;}
 .card.body{padding:16px;}
 .card h3{color:var(--navy);font-size:18px;margin-bottom:8px;}
 .card p{font-size:14px;margin:0;}
-.overview{background:var(--card);border-radius:2px;padding:24px 22px;}
+.overview{background:var(--card);border-radius:12px;padding:24px 22px;}
 .overview dl{display:grid;grid-template-columns:5.5em 1fr;row-gap:10px;}
 .overview dt{color:var(--gold);font-weight:bold;}
 .overview dd{margin:0;}
@@ -50,6 +50,11 @@ p{margin-bottom:14px;}
 .final 
 footer{padding:28px 0 40px;text-align:center;font-size:13px;color:#777;}
 .p-price{color:var(--gold);font-weight:bold;}
+
+/* 揃え（2026-12-04 福田さん再指示）：本文・見出しは基本中央揃え */
+section h2, section h3{text-align:center;}
+section p{text-align:center;}
+.el{text-align:center;}
 </style>
 </head>
 <body>
