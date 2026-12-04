@@ -12,36 +12,36 @@
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
---paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7;
+--paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7; --shu:#9e3b2e;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--paper);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.9;font-size:16px;}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px;}
-section{padding:44px 0;}
+section{padding:96px 0;}
 h2{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:26px;color:var(--navy);line-height:1.5;margin-bottom:20px;}
 h3{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;color:var(--navy);line-height:1.5;}
 p{margin-bottom:14px;}
 a{color:var(--navy);}
-.hero{padding:124px 0 8px;text-align:center;}
+.hero{padding:88px 0 8px;text-align:center;}
 .hero .pre{color:var(--gold);font-weight:bold;letter-spacing:.12em;font-size:15px;}
 .hero h1{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:32px;color:var(--navy);line-height:1.45;margin:14px 0 10px;}
 .hero .sub{font-size:16px;}
 .btn{display:block;max-width:420px;margin:26px auto 6px;background:var(--navy);color:#fff;text-align:center;text-decoration:none;font-weight:bold;font-size:18px;padding:16px 20px;border-radius:999px;}
 
 .btn.sub{background:transparent;color:var(--navy);border:2px solid var(--navy);margin-top:14px;}.btn-note{text-align:center;font-size:13px;color:#666;}
-.box{background:var(--card);border-radius:12px;padding:24px 22px;box-shadow:0 2px 10px rgba(29,42,74,.06);}
+.box{background:var(--card);border:1px solid #ddd2b8;border-radius:2px;padding:24px 22px;}
 .box.gold{border:2px solid var(--gold);box-shadow:none;}
-table.menu{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;}
+table.menu{width:100%;border-collapse:collapse;background:var(--card);border-radius:2px;overflow:hidden;}
 table.menu th,table.menu td{padding:13px 16px;border-bottom:1px solid #eee5d0;text-align:left;font-size:15px;}
 table.menu tr:last-child th,table.menu tr:last-child td{border-bottom:none;}
 table.menu td.price{text-align:right;font-weight:bold;color:var(--gold);white-space:nowrap;}
 .elements{display:grid;gap:10px;}
 @media(min-width:640px){.elements{grid-template-columns:1fr 1fr;}}
-.el{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:10px 16px;font-size:15px;}
+.el{background:var(--card);border-left:4px solid var(--gold);border-radius:2px;padding:10px 16px;font-size:15px;}
 .el b{color:var(--navy);}
 .cards{display:grid;gap:18px;}
 @media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr);}}
-.card{background:var(--card);border-radius:12px;padding:20px 18px;box-shadow:0 2px 10px rgba(29,42,74,.08);}
+.card{background:var(--card);border-radius:2px;padding:20px 18px;}
 .card h3{font-size:18px;margin-bottom:4px;}
 .card .price{color:var(--gold);font-weight:bold;font-size:17px;margin-bottom:8px;}
 .card p{font-size:14px;margin:0;}
@@ -63,29 +63,29 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
 @media(max-width:760px){
 .header nav{padding:13px 20px;}
-.nav-menu{display:flex;position:fixed;top:0;right:0;left:auto;bottom:0;width:min(78vw,320px);background:rgba(247,242,231,.98);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:76px;padding-bottom:32px;gap:0;z-index:1000;overflow-y:auto;border-left:1px solid #ddd2b8;box-shadow:-4px 0 24px rgba(29,42,74,.18);transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;}
+.nav-menu{display:flex;position:fixed;top:0;right:0;left:auto;bottom:0;width:min(78vw,320px);background:rgba(247,242,231,.98);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:76px;padding-bottom:32px;gap:0;z-index:1000;overflow-y:auto;border-left:1px solid #ddd2b8;box-shadow:-4px 0 24px rgba(43,43,38,.18);transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;}
 .nav-menu.open{transform:none;visibility:visible;}
 .nav-toggle{display:flex;}
-.nav-item{font-size:.88rem;letter-spacing:.22em;padding:14px 0;width:100%;text-align:center;border-bottom:1px solid rgba(75,47,31,.08);}
-.nav-item:first-child{border-top:1px solid rgba(75,47,31,.08);}
+.nav-item{font-size:.88rem;letter-spacing:.22em;padding:14px 0;width:100%;text-align:center;border-bottom:1px solid rgba(43,43,38,.10);}
+.nav-item:first-child{border-top:1px solid rgba(43,43,38,.10);}
 }
 .footer-nav{display:flex;justify-content:center;gap:24px;margin-bottom:32px;flex-wrap:wrap;}
 .footer-nav a{font-size:12px;color:#77705f;letter-spacing:.1em;text-decoration:none;}
 .copyright{font-size:11px;color:#99917c;letter-spacing:.15em;}
-.page-img{width:100%;height:auto;border-radius:12px;display:block;}
-.hero-img{margin-top:26px;box-shadow:0 4px 18px rgba(29,42,74,.12);}
+.page-img{width:100%;height:auto;border-radius:2px;display:block;}
+.hero-img{margin-top:26px;}
 .sheet-img{margin-top:18px;border:1px solid #eee5d0;}
 .oracle-img{max-width:480px;margin:0 auto 20px;}
 .face-img{width:170px;height:auto;margin:6px auto 14px;display:block;}
 .tea-bg{background:linear-gradient(rgba(247,242,231,.76),rgba(247,242,231,.80)),url('images/passcode-tea-bg.jpg') center/cover no-repeat;}
 .hero .tagline{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:19px;color:var(--gold);letter-spacing:.1em;margin:4px 0 10px;font-weight:600;}
-.cycle-img{display:block;width:100%;max-width:560px;margin:18px auto 4px;border-radius:10px;box-shadow:0 4px 18px rgba(31,42,68,.15);}
+.cycle-img{display:block;width:100%;max-width:560px;margin:18px auto 4px;border-radius:2px;}
 
 /* ===== 旧ページとの統一：フォントと表示アニメーション（2026-11-27） ===== */
 .nav-item,.footer-nav a{font-family:"Noto Sans JP",sans-serif;}
 .nav-brand{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:#1c1a16;line-height:1.25;}
 .nav-brand span{font-family:"Cormorant Garamond",serif;color:#7a6248;}
-.header{background:rgba(245,242,236,0.92);border-bottom:1px solid rgba(75,47,31,0.18);box-shadow:0 1px 0 rgba(75,47,31,0.08);}
+.header{background:rgba(245,242,236,0.92);border-bottom:1px solid rgba(43,43,38,0.18);box-shadow:0 1px 0 rgba(43,43,38,0.08);}
 .header nav{max-width:1180px;margin:0 auto;box-sizing:border-box;}
 @media(max-width:760px){
 .nav-brand{font-size:13px;letter-spacing:0.18em;color:rgba(28,26,22,0.9);max-width:calc(100vw - 84px);}
@@ -93,9 +93,15 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .header nav{min-height:58px;padding:11px 18px;}
 .header{background:rgba(245,242,236,0.9);}
 }
-html.js .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease;}
-html.js .reveal.visible{opacity:1;transform:translateY(0);}
-@media (prefers-reduced-motion: reduce){html.js .reveal{transition:none;}.nav-menu{transition:none;}}
+@media (prefers-reduced-motion: reduce){.nav-menu{transition:none;}}
+
+/* ===== 新デザイン（2026-12-04 デザイン計画） ===== */
+.here-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--shu);margin-right:7px;vertical-align:2px;}
+.hero{position:relative;}
+.hero-side{position:absolute;top:112px;right:36px;display:flex;flex-direction:column;align-items:center;gap:16px;}
+.v-text{writing-mode:vertical-rl;font-size:14px;letter-spacing:.42em;color:var(--navy);}
+.seal{display:flex;align-items:center;justify-content:center;width:27px;height:27px;background:var(--shu);color:#fff;font-size:15px;border-radius:2px;line-height:1;}
+@media(max-width:640px){.hero-side{right:16px;top:100px;}.v-text{font-size:12px;}.hero .wrap{padding-right:64px;}}
 </style>
 </head>
 <body>
@@ -113,7 +119,7 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 <a href="sokudo.html" class="nav-item">息道</a>
 <a href="tate.html" class="nav-item">殺陣道場</a>
 <a href="tea.html" class="nav-item">テーブル茶道</a>
-<a href="passcode.html" class="nav-item" style="color: var(--gold);">口伝数秘術</a>
+<a href="passcode.html" class="nav-item" style="color: var(--gold);"><span class="here-dot"></span>口伝数秘術</a>
 <a href="profile.html" class="nav-item">代表紹介</a>
 <a href="tanemaki.html" class="nav-item">イベント・企画の種</a>
 </div>
@@ -122,6 +128,7 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 
 <!-- HERO -->
 <header class="hero">
+<div class="hero-side"><span class="v-text">すべては呼吸へと還る</span><span class="seal">倭</span></div>
 <div class="wrap">
 <p class="pre">口伝数秘術 MY SOUL PASSCODE</p>
 <h1>数字は、自分の設計図だ。</h1>
@@ -132,19 +139,19 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 </header>
 
 <!-- 口伝数秘術とMY SOUL PASSCODE -->
-<section class="reveal">
+<section>
 <div class="wrap">
 <h2>口伝数秘術と、MY SOUL PASSCODE</h2>
 <p>MY SOUL PASSCODE は、口伝数秘術を土台に、鑑定士・福田ひろしが独自に組み上げた鑑定です。</p>
 <p>氏名と生年月日から導き出す10の数字を、「Personal Life Map（人生の海図）」として、1枚の宝の地図として読み解きます。</p>
-<p>占いの手法を使いますが、未来を言い当てるものではありません。数字やカードを手がかりにご自分の設計図を読み解き、対話を通して今を理解し、次への備えを一緒に考えます。</p> <p>今の課題や、これまでの出来事と照らし合わせながら、数字の意味を自分のこととして理解していく。そのなかで、忘れかけていた自分の感覚を取り戻していきます。キーワードや、数字同士のつながり方は、私が感じた内容でお伝えします。けれど、実際に考え、使っていくのはご自身です。使うこと、活かすこと。口伝数秘は、知識として知っているだけでは、ただの学問で終わってしまいます。使ってこそ、活かしてこその術なのです。</p>
-<p>口伝数秘は、計算方法・アルファベットの変換表・採用する数字が一般的な数秘術とは異なります。そのため、同じお名前・生年月日でも、一般的な数秘術とは別の数字が出ることがあります。</p>
+<p>占いの手法を使いますが、未来を言い当てるものではありません。<br>数字やカードを手がかりにご自分の設計図を読み解き、対話を通して今を理解し、次への備えを一緒に考えます。</p> <p>今の課題や、これまでの出来事と照らし合わせながら、数字の意味を自分のこととして理解していく。<br>そのなかで、忘れかけていた自分の感覚を取り戻していきます。<br>キーワードや、数字同士のつながり方は、私が感じた内容でお伝えします。<br>けれど、実際に考え、使っていくのはご自身です。<br>使うこと、活かすこと。<br>口伝数秘は、知識として知っているだけでは、ただの学問で終わってしまいます。<br>使ってこそ、活かしてこその術なのです。</p>
+<p>口伝数秘は、計算方法・アルファベットの変換表・採用する数字が一般的な数秘術とは異なります。<br>そのため、同じお名前・生年月日でも、一般的な数秘術とは別の数字が出ることがあります。</p>
 <p>2025年5月に鑑定を始めて以来、延べ80名以上の方の鑑定を行ってきました（2026年11月現在）。</p>
 </div>
 </section>
 
 <!-- Personal Life Map 10要素 -->
-<section class="reveal">
+<section>
 <div class="wrap">
 <h2>Personal Life Map（10要素）</h2>
 <p>鑑定では、次の10要素を読み解きます。</p>
@@ -166,7 +173,7 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 </section>
 
 <!-- 鑑定メニュー -->
-<section class="reveal">
+<section>
 <div class="wrap">
 <h2>鑑定メニュー</h2>
 <table class="menu">
@@ -181,7 +188,7 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 </section>
 
 <!-- オラクルカード -->
-<section class="reveal">
+<section>
 
 <div class="wrap">
 <h2>オリジナル数秘オラクルカード</h2> 
@@ -222,10 +229,10 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 </section>
 
 <!-- 講座 -->
-<section class="reveal">
+<section>
 <div class="wrap">
 <h2>講座</h2>
-<p>読み手になりたい方へ。口伝数秘の読み方を学ぶ講座（全5回）をご用意しています。修了後は、鑑定士として活動することもできます。</p>
+<p>読み手になりたい方へ。<br>口伝数秘の読み方を学ぶ講座（全5回）をご用意しています。<br>修了後は、鑑定士として活動することもできます。</p>
 <a class="btn" href="passcode-course.html">講座の詳細を見る</a>
 <p class="btn-note">講座の専用ページが開きます</p>
 </div>
@@ -237,8 +244,8 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 <h2>数秘のお茶会（初回体験会）</h2>
 <div class="box gold">
 <p>テーブル茶道で呼吸と心を整えてから、簡易版のシート（LP・S・B・M-1・M-2）を使って、参加者同士で読み合うグループワークです。</p>
-<p>参加をご希望の方は、申込フォームで「数秘のお茶会（初回体験会）への参加希望」を選んでお知らせください。お寄せいただいたご希望を受けて、開催を形にしていきます。希望の曜日・時間帯も、あわせてご記入いただけます。</p>
-<p style="margin:0;">3名以上集まりましたら、開催日を相談して決めます。人数は3名〜6名（3名から開催）、時間の目安は90〜120分です。参加費は、基本料金 ¥5,000 に会場費・諸経費を加えた形で、開催ごとにご案内します。終了後には、アンケートへのご協力をお願いしています。</p>
+<p>参加をご希望の方は、申込フォームで「数秘のお茶会（初回体験会）への参加希望」を選んでお知らせください。<br>お寄せいただいたご希望を受けて、開催を形にしていきます。<br>希望の曜日・時間帯も、あわせてご記入いただけます。</p>
+<p style="margin:0;">3名以上集まりましたら、開催日を相談して決めます。<br>人数は3名〜6名（3名から開催）、時間の目安は90〜120分です。<br>参加費は、基本料金 ¥5,000 に会場費・諸経費を加えた形で、開催ごとにご案内します。<br>終了後には、アンケートへのご協力をお願いしています。</p>
 </div>
   
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScOZK7NxlS2LwniKhGI4_dCpC8KUn51zE37EX9XY9wZdGtBDA/viewform" target="_blank" rel="noopener">参加希望をフォームで送る</a>
@@ -247,7 +254,7 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 </section>
 
 <!-- 受け方 -->
-<section class="reveal">
+<section>
 <div class="wrap">
 <h2>鑑定の受け方</h2>
 <div class="box">
@@ -260,10 +267,10 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 </section>
 
 <!-- note -->
-<section class="reveal">
+<section>
 <div class="wrap">
 <h2>note「今月の海図」</h2>
-<p>無料連載「今月の海図」を note で公開しています。その月の数字の流れを、毎月の海図としてお届けします。</p>
+<p>無料連載「今月の海図」を note で公開しています。<br>その月の数字の流れを、毎月の海図としてお届けします。</p>
 <p><a href="https://note.com/wajinkai_fukky" target="_blank" rel="noopener">note（福田ひろし）を読む</a></p>
 </div>
 </section>
@@ -272,24 +279,24 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 <section id="after" class="reveal">
 <div class="wrap">
 <h2>鑑定を受けた方へ</h2>
-<p>鑑定は、地図を受け取って終わりではありません。数字の流れは月ごとに変わっていきます。受け取った地図を、その流れと重ねながら日常の中で使っていくことが大切です。</p>
-<p>その月の流れは、無料連載「今月の海図」で毎月お届けしています（上の節をご覧ください）。鑑定を受けた方には、ご自分の数字と重ねて読む、毎月の伴走としてお使いいただけます。</p>
+<p>鑑定は、地図を受け取って終わりではありません。<br>数字の流れは月ごとに変わっていきます。<br>受け取った地図を、その流れと重ねながら日常の中で使っていくことが大切です。</p>
+<p>その月の流れは、無料連載「今月の海図」で毎月お届けしています（上の節をご覧ください）。<br>鑑定を受けた方には、ご自分の数字と重ねて読む、毎月の伴走としてお使いいただけます。</p>
 <p>流れを深く読みたい方は<a href="#cycle">周期診断</a>を、数字を自分で読めるようになりたい方は講座をご用意しています。</p>
 <p><a href="passcode-course.html">講座の詳細を見る</a></p>
 <div class="box gold" style="margin-top:18px;">
 <h3 style="margin-top:0;">パーソナルカレンダー</h3>
-<p>パーソナルカレンダーは、鑑定結果をもとにお作りする、受注生産のカレンダーです。好きな写真を使用して、あなた専用の6ヶ月カレンダーも作成可能です。その方の数秘で計算した6ヶ月分の月と日のキーワードを、専用デザインで制作し、ポスターサイズで印刷してお届けします。価格は<strong style="font-size:18px;">¥11,000</strong>です。ご希望の方は、LINEまたは申込フォームからご相談ください。</p>
+<p>パーソナルカレンダーは、鑑定結果をもとにお作りする、受注生産のカレンダーです。<br>好きな写真を使用して、あなた専用の6ヶ月カレンダーも作成可能です。<br>その方の数秘で計算した6ヶ月分の月と日のキーワードを、専用デザインで制作し、ポスターサイズで印刷してお届けします。<br>価格は<strong style="font-size:18px;">¥11,000</strong>です。<br>ご希望の方は、LINEまたは申込フォームからご相談ください。</p>
 </div>
-<p class="note">この鑑定は、ご自身の設計図を読み解くための対話です。医療・法律・投資など、専門的なご相談は、各種の専門家へご相談ください。</p>
+<p class="note">この鑑定は、ご自身の設計図を読み解くための対話です。<br>医療・法律・投資など、専門的なご相談は、各種の専門家へご相談ください。</p>
 </div>
 </section>
 
 <!-- 相談・申込 -->
-<section class="reveal final">
+<section class="final">
 <div class="wrap">
 <img class="face-img" src="images/passcode-face.webp" alt="鑑定士・福田ひろし">
 <h2>ご相談・お申し込み</h2>
-<p>お申し込みはフォームから受け付けています。ご相談・ご質問は、公式LINEからも可能です。</p>
+<p>お申し込みはフォームから受け付けています。<br>ご相談・ご質問は、公式LINEからも可能です。</p>
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScOZK7NxlS2LwniKhGI4_dCpC8KUn51zE37EX9XY9wZdGtBDA/viewform" target="_blank" rel="noopener">申込フォームへ</a><p class="btn-note">Googleフォームが開きます</p><a class="btn sub" href="https://lin.ee/tJDJseM" target="_blank" rel="noopener">LINEで相談・質問する</a><p class="btn-note">公式LINEが開きます</p>
 <p class="note" style="margin-top:16px;">「数秘のお茶会（初回体験会）」への参加希望も、申込フォームからお知らせください。</p>
 </div>
@@ -329,22 +336,5 @@ if (_toggle && _menu) {
 }
 </script>
 
-<script>
-(function(){
-  var els = document.querySelectorAll('.reveal');
-  function showAll(){ els.forEach(function(el){ el.classList.add('visible'); }); }
-  if(!('IntersectionObserver' in window)){ showAll(); return; }
-  var obs = new IntersectionObserver(function(entries){
-    entries.forEach(function(entry, i){
-      if(entry.isIntersecting){
-        setTimeout(function(){ entry.target.classList.add('visible'); }, i * 120);
-        obs.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.08 });
-  els.forEach(function(el){ obs.observe(el); });
-  setTimeout(showAll, 2500);
-})();
-</script>
 </body>
 </html>
