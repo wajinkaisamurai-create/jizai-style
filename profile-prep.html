@@ -13,36 +13,36 @@
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
---paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7;
+--paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7; --shu:#9e3b2e;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--paper);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.9;font-size:16px;}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px;}
-section{padding:44px 0;}
+section{padding:96px 0;}
 h2{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:26px;color:var(--navy);line-height:1.5;margin-bottom:20px;}
 h3{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;color:var(--navy);line-height:1.5;}
 p{margin-bottom:14px;}
 a{color:var(--navy);}
-.hero{padding:124px 0 8px;text-align:center;}
+.hero{padding:88px 0 8px;text-align:center;}
 .hero .pre{color:var(--gold);font-weight:bold;letter-spacing:.12em;font-size:15px;}
 .hero h1{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:32px;color:var(--navy);line-height:1.45;margin:14px 0 10px;}
 .hero .sub{font-size:16px;}
 .btn{display:block;max-width:420px;margin:26px auto 6px;background:var(--navy);color:#fff;text-align:center;text-decoration:none;font-weight:bold;font-size:18px;padding:16px 20px;border-radius:999px;}
 
 .btn.sub{background:transparent;color:var(--navy);border:2px solid var(--navy);margin-top:14px;}.btn-note{text-align:center;font-size:13px;color:#666;}
-.box{background:var(--card);border-radius:12px;padding:24px 22px;box-shadow:0 2px 10px rgba(29,42,74,.06);}
+.box{background:var(--card);border:1px solid #ddd2b8;border-radius:2px;padding:24px 22px;}
 .box.gold{border:2px solid var(--gold);box-shadow:none;}
-table.menu{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;}
+table.menu{width:100%;border-collapse:collapse;background:var(--card);border-radius:2px;overflow:hidden;}
 table.menu th,table.menu td{padding:13px 16px;border-bottom:1px solid #eee5d0;text-align:left;font-size:15px;}
 table.menu tr:last-child th,table.menu tr:last-child td{border-bottom:none;}
 table.menu td.price{text-align:right;font-weight:bold;color:var(--navy);white-space:nowrap;}
 .elements{display:grid;gap:10px;}
 @media(min-width:640px){.elements{grid-template-columns:1fr 1fr;}}
-.el{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:10px 16px;font-size:15px;}
+.el{background:var(--card);border-left:4px solid var(--gold);border-radius:2px;padding:10px 16px;font-size:15px;}
 .el b{color:var(--navy);}
 .cards{display:grid;gap:18px;}
 @media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr);}}
-.card{background:var(--card);border-radius:12px;padding:20px 18px;box-shadow:0 2px 10px rgba(29,42,74,.08);}
+.card{background:var(--card);border-radius:2px;padding:20px 18px;}
 .card h3{font-size:18px;margin-bottom:4px;}
 .card .price{color:var(--gold);font-weight:bold;font-size:17px;margin-bottom:8px;}
 .card p{font-size:14px;margin:0;}
@@ -64,32 +64,32 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
 @media(max-width:760px){
 .header nav{padding:13px 20px;}
-.nav-menu{display:flex;position:fixed;top:0;right:0;left:auto;bottom:0;width:min(78vw,320px);background:rgba(247,242,231,.98);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:76px;padding-bottom:32px;gap:0;z-index:1000;overflow-y:auto;border-left:1px solid #ddd2b8;box-shadow:-4px 0 24px rgba(29,42,74,.18);transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;}
+.nav-menu{display:flex;position:fixed;top:0;right:0;left:auto;bottom:0;width:min(78vw,320px);background:rgba(247,242,231,.98);flex-direction:column;align-items:center;justify-content:flex-start;padding-top:76px;padding-bottom:32px;gap:0;z-index:1000;overflow-y:auto;border-left:1px solid #ddd2b8;box-shadow:-4px 0 24px rgba(43,43,38,.18);transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility .3s;}
 .nav-menu.open{transform:none;visibility:visible;}
 .nav-toggle{display:flex;}
-.nav-item{font-size:.88rem;letter-spacing:.22em;padding:14px 0;width:100%;text-align:center;border-bottom:1px solid rgba(75,47,31,.08);}
-.nav-item:first-child{border-top:1px solid rgba(75,47,31,.08);}
+.nav-item{font-size:.88rem;letter-spacing:.22em;padding:14px 0;width:100%;text-align:center;border-bottom:1px solid rgba(43,43,38,.10);}
+.nav-item:first-child{border-top:1px solid rgba(43,43,38,.10);}
 }
 .footer-nav{display:flex;justify-content:center;gap:24px;margin-bottom:32px;flex-wrap:wrap;}
 .footer-nav a{font-size:12px;color:#77705f;letter-spacing:.1em;text-decoration:none;}
 .copyright{font-size:11px;color:#99917c;letter-spacing:.15em;}
-.page-img{width:100%;height:auto;border-radius:12px;display:block;}
-.hero-img{margin-top:26px;box-shadow:0 4px 18px rgba(29,42,74,.12);}
+.page-img{width:100%;height:auto;border-radius:2px;display:block;}
+.hero-img{margin-top:26px;}
 .sheet-img{margin-top:18px;border:1px solid #eee5d0;}
 .oracle-img{max-width:480px;margin:0 auto 20px;}
 .face-img{width:170px;height:auto;margin:6px auto 14px;display:block;}
 .tea-bg{background:linear-gradient(rgba(247,242,231,.76),rgba(247,242,231,.80)),url('images/passcode-tea-bg.jpg') center/cover no-repeat;}
 .hero .tagline{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:19px;color:var(--gold);letter-spacing:.1em;margin:4px 0 10px;font-weight:600;}
-.cycle-img{display:block;width:100%;max-width:560px;margin:18px auto 4px;border-radius:10px;box-shadow:0 4px 18px rgba(31,42,68,.15);}
+.cycle-img{display:block;width:100%;max-width:560px;margin:18px auto 4px;border-radius:2px;}
 .sns{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px auto 0;width:100%;}
 .btn-sub{display:inline-block;border:2px solid var(--navy, #1d2a4a);color:var(--navy, #1d2a4a);background:transparent;text-align:center;text-decoration:none;font-weight:bold;font-size:15px;padding:9px 26px;border-radius:999px;}
 .voices{display:grid;gap:12px;margin-top:6px;}
 @media(min-width:640px){.voices{grid-template-columns:1fr 1fr;}}
-.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:14px 18px;box-shadow:0 2px 8px rgba(29,42,74,.06);}
+.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:2px;padding:14px 18px;}
 .vcard p{margin:0;font-size:15px;}
 .vcard .who{font-size:13px;color:#666;margin-top:6px;}
 @media(min-width:640px){.cards.menu{grid-template-columns:repeat(2,1fr);}}
-.eventbox{border:2px solid var(--gold);background:var(--card);border-radius:12px;padding:24px 22px;margin-bottom:26px;}
+.eventbox{border:2px solid var(--gold);background:var(--card);border-radius:2px;padding:24px 22px;margin-bottom:26px;}
 .eventbox h3{margin-top:0;}
 .eventbox .btn{margin-top:18px;margin-bottom:2px;}
 .stagemap{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:18px 0 8px;background:var(--card);border:1px solid #eee5d0;border-radius:12px;padding:16px 18px;}
@@ -105,7 +105,7 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .nav-item,.footer-nav a{font-family:"Noto Sans JP",sans-serif;}
 .nav-brand{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:#1c1a16;line-height:1.25;}
 .nav-brand span{font-family:"Cormorant Garamond",serif;color:#7a6248;}
-.header{background:rgba(245,242,236,0.92);border-bottom:1px solid rgba(75,47,31,0.18);box-shadow:0 1px 0 rgba(75,47,31,0.08);}
+.header{background:rgba(245,242,236,0.92);border-bottom:1px solid rgba(43,43,38,0.18);box-shadow:0 1px 0 rgba(43,43,38,0.08);}
 .header nav{max-width:1180px;margin:0 auto;box-sizing:border-box;}
 @media(max-width:760px){
 .nav-brand{font-size:13px;letter-spacing:0.18em;color:rgba(28,26,22,0.9);max-width:calc(100vw - 84px);}
@@ -113,9 +113,7 @@ footer{padding:56px 20px 40px;border-top:1px solid #ddd2b8;text-align:center;fon
 .header nav{min-height:58px;padding:11px 18px;}
 .header{background:rgba(245,242,236,0.9);}
 }
-html.js .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease;}
-html.js .reveal.visible{opacity:1;transform:translateY(0);}
-@media (prefers-reduced-motion: reduce){html.js .reveal{transition:none;}.nav-menu{transition:none;}}
+@media (prefers-reduced-motion: reduce){.nav-menu{transition:none;}}
 
 .history{width:100%;border-collapse:collapse;margin-top:10px;}
 .history th,.history td{padding:10px 8px;border-bottom:1px solid #e3d9c2;text-align:left;vertical-align:top;line-height:1.8;}
@@ -129,6 +127,14 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 .quals{list-style:none;padding:0;margin:8px 0 0;}
 .quals li{padding:8px 4px;border-bottom:1px solid #e3d9c2;}
 .quals li::before{content:"・";color:var(--gold);margin-right:2px;}
+
+/* ===== 新デザイン（2026-12-04 デザイン計画） ===== */
+.here-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--shu);margin-right:7px;vertical-align:2px;}
+.hero{position:relative;}
+.hero-side{position:absolute;top:112px;right:36px;display:flex;flex-direction:column;align-items:center;gap:16px;}
+.v-text{writing-mode:vertical-rl;font-size:14px;letter-spacing:.42em;color:var(--navy);}
+.seal{display:flex;align-items:center;justify-content:center;width:27px;height:27px;background:var(--shu);color:#fff;font-size:15px;border-radius:2px;line-height:1;}
+@media(max-width:640px){.hero-side{right:16px;top:100px;}.v-text{font-size:12px;}.hero .wrap{padding-right:64px;}}
 </style>
 </head>
 <body>
@@ -147,12 +153,13 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
 <a href="tate.html" class="nav-item">殺陣道場</a>
 <a href="tea.html" class="nav-item">テーブル茶道</a>
 <a href="passcode.html" class="nav-item">口伝数秘術</a>
-<a href="profile.html" class="nav-item" style="color: var(--gold);">代表紹介</a>
+<a href="profile.html" class="nav-item" style="color: var(--gold);"><span class="here-dot"></span>代表紹介</a>
 <a href="tanemaki.html" class="nav-item">イベント・企画の種</a>
 </div>
 </nav>
 </header>
 <header class="hero">
+  <div class="hero-side"><span class="v-text">すべては呼吸へと還る</span><span class="seal">倭</span></div>
   <div class="wrap">
     <div class="profile-hero">
       <div class="profile-photo"><img src="images/Image5.jpg" alt="縁側で刀を手に静かに座る福田ひろし"></div>
@@ -161,33 +168,33 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
         <h1>福田 ひろし</h1>
         <p class="sub">福和倭迅会（ふくわ わじんかい）代表／Hiroshi Fukuta</p>
         <p class="sub">殺陣師／息道 提唱者／口伝数秘術 鑑定士／テーブル茶道インストラクター</p>
-        <p>殺陣の人、お茶の人、数秘の人。そう呼ばれることがあります。どれも間違いではありませんが、自分の中では、どれも入口です。私が作りたいのは、場です。</p>
-        <p>詰め込みすぎない方が、人は自然に動き始めます。「ここに居ていいんだ」そんな感覚が生まれる場所を作りたいと思っています。</p>
+        <p>殺陣の人、お茶の人、数秘の人。<br>そう呼ばれることがあります。<br>どれも間違いではありませんが、自分の中では、どれも入口です。<br>私が作りたいのは、場です。</p>
+        <p>詰め込みすぎない方が、人は自然に動き始めます。<br>「ここに居ていいんだ」そんな感覚が生まれる場所を作りたいと思っています。</p>
       </div>
     </div>
-    <p style="text-align:left; margin-top:24px;">『自在流』について。殺陣に流派をつけることは、もともと考えていませんでした。流派を固定せず、その場に応じて対応できる自由さを保ちたい。そんな自由自在な殺陣でありたいという思いから、名乗るのであれば『自在流』と言うようになりました。考え方の本体は、<a href="tate.html">殺陣道場のページ</a>にまとめています。</p>
+    <p style="text-align:left; margin-top:24px;">『自在流』について。<br>殺陣に流派をつけることは、もともと考えていませんでした。<br>流派を固定せず、その場に応じて対応できる自由さを保ちたい。<br>そんな自由自在な殺陣でありたいという思いから、名乗るのであれば『自在流』と言うようになりました。<br>考え方の本体は、<a href="tate.html">殺陣道場のページ</a>にまとめています。</p>
   </div>
 </header>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>入口と場</h2>
-    <p>殺陣、テーブル茶道、口伝数秘術、息道。入口は、違っていてかまいません。刀から入る人、お茶から入る人、数字から入る人、呼吸から入る人。</p>
-    <p>ここに来る人に、特別な条件はありません。職業も、年齢も、性別も、趣味も関係ありません。それぞれが、自分の得意や興味を持って来られる場所。私が人に教える場所というより、みんなが自分の感覚を思い出す場所です。正解はすでに、あなたの身体の中にあります。</p>
-    <p>目指しているのは、「教室」というより縁側に近い空間です。ふらっと来てもいい。ただ居るだけでもいい。話したくなったら話せばいい。誰かが強く引っ張るのではなく、私は見て、聞いて、必要な時にだけ返す。そのくらいが、ちょうどいい。帰る頃、少し呼吸が楽になっている。それだけでも、十分だと思っています。</p>
+    <p>殺陣、テーブル茶道、口伝数秘術、息道。<br>入口は、違っていてかまいません。<br>刀から入る人、お茶から入る人、数字から入る人、呼吸から入る人。</p>
+    <p>ここに来る人に、特別な条件はありません。<br>職業も、年齢も、性別も、趣味も関係ありません。<br>それぞれが、自分の得意や興味を持って来られる場所。<br>私が人に教える場所というより、みんなが自分の感覚を思い出す場所です。<br>正解はすでに、あなたの身体の中にあります。</p>
+    <p>目指しているのは、「教室」というより縁側に近い空間です。<br>ふらっと来てもいい。<br>ただ居るだけでもいい。<br>話したくなったら話せばいい。<br>誰かが強く引っ張るのではなく、私は見て、聞いて、必要な時にだけ返す。<br>そのくらいが、ちょうどいい。<br>帰る頃、少し呼吸が楽になっている。<br>それだけでも、十分だと思っています。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>転機</h2>
     <p>2022年に胃がんが見つかり、手術で胃の上部3分の1を切除しました。</p>
-    <p>3分の1が無くなっただけで、それまで無意識にできていた呼吸が、急に苦しくなりました。手術後は、寝巻きや下着のゴムに腹部を圧迫されると、息が入りづらくなりました。今でも、腹部を圧迫される衣服は呼吸自体が辛くなります。退院後、久しぶりの稽古で帯を締めたとき、腰骨の位置で身体が安定し、自然と腹式呼吸ができることが分かりました。腹部を圧迫するゴムと、腰骨の位置で締める帯。締める位置の違いが、呼吸のしやすさを分けていました。和装の構造が、呼吸を助けてくれるのだと実感しました。</p>
-    <p>振り返ると、満員電車と都心の空気、自分の意見を飲み込み続ける働き方が、少しずつ呼吸を浅くしていました。身体は、言葉より先に知っていたのだと思います。</p>
+    <p>3分の1が無くなっただけで、それまで無意識にできていた呼吸が、急に苦しくなりました。<br>手術後は、寝巻きや下着のゴムに腹部を圧迫されると、息が入りづらくなりました。<br>今でも、腹部を圧迫される衣服は呼吸自体が辛くなります。<br>退院後、久しぶりの稽古で帯を締めたとき、腰骨の位置で身体が安定し、自然と腹式呼吸ができることが分かりました。<br>腹部を圧迫するゴムと、腰骨の位置で締める帯。<br>締める位置の違いが、呼吸のしやすさを分けていました。<br>和装の構造が、呼吸を助けてくれるのだと実感しました。</p>
+    <p>振り返ると、満員電車と都心の空気、自分の意見を飲み込み続ける働き方が、少しずつ呼吸を浅くしていました。<br>身体は、言葉より先に知っていたのだと思います。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>経歴</h2>
     <table class="history">
@@ -208,72 +215,72 @@ html.js .reveal.visible{opacity:1;transform:translateY(0);}
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>活動の一例</h2>
     <div class="eventbox">
       <h3>さんにち市・活き活きマルシェ</h3>
-      <p>地域のマルシェで、殺陣体験・数秘術鑑定・テーブル茶道体験などを実施。「知っているつもりだった日本文化を、改めて知れた」「"あぁ、自分だな"って感じがした」——そんな声をいただいています。</p>
+      <p>地域のマルシェで、殺陣体験・数秘術鑑定・テーブル茶道体験などを実施。<br>「知っているつもりだった日本文化を、改めて知れた」「"あぁ、自分だな"って感じがした」——そんな声をいただいています。</p>
     </div>
     <div class="eventbox">
       <h3>箱根遊船「大茶会」</h3>
-      <p>芦ノ湖の湖上、お茶をテーマにした船内でのお点前体験。正座不要のテーブル茶道で、初めての方でも楽しめる内容です。</p>
+      <p>芦ノ湖の湖上、お茶をテーマにした船内でのお点前体験。<br>正座不要のテーブル茶道で、初めての方でも楽しめる内容です。</p>
     </div>
     <div class="eventbox">
       <h3>出張体験・企画相談</h3>
-      <p>会場・人数・目的に合わせて、その場が一番活きる形を一緒に考えます。まずはLINEなどから、気になったタイミングでご相談ください。</p>
+      <p>会場・人数・目的に合わせて、その場が一番活きる形を一緒に考えます。<br>まずはLINEなどから、気になったタイミングでご相談ください。</p>
     </div>
     <p style="margin-top:22px;">詳しい開催の記録は、企画ページ「イベント・企画の種」にまとめています。</p>
     <p style="margin:0; text-align:center;"><a class="btn-sub" href="tanemaki.html#report">開催報告を見る</a></p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>贈られた言葉</h2>
     <p style="text-align:center;font-size:20px;letter-spacing:.08em;">幸結来 ―サムライ―</p>
-    <p>祭りで出会った書家に、殺陣の所作をお伝えした際、「文字が降りてきた」と言って贈っていただいた言葉です。幸せを結び、来たる。今も大切に持ち歩いています。</p>
+    <p>祭りで出会った書家に、殺陣の所作をお伝えした際、「文字が降りてきた」と言って贈っていただいた言葉です。<br>幸せを結び、来たる。<br>今も大切に持ち歩いています。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>今、伝えたいこと</h2>
-    <p>ずっと、息が詰まっていました。言いたいことを飲み込み、「なんでもない」と笑い、自分を出すことは誰かの迷惑になる気がしていた時期があります。</p>
-    <p>今も、全部解決したわけではありません。まだ途中です。ただ、身体が変わったことで分かってきました。人は、無理をし続けると、呼吸から先に苦しくなるのだと。だから、変わらなくていいんです。変わるのは、本人が願った時だけ。ただ、きっかけくらいは渡せるかもしれない。そのくらいに思っています。</p>
+    <p>ずっと、息が詰まっていました。<br>言いたいことを飲み込み、「なんでもない」と笑い、自分を出すことは誰かの迷惑になる気がしていた時期があります。</p>
+    <p>今も、全部解決したわけではありません。<br>まだ途中です。<br>ただ、身体が変わったことで分かってきました。<br>人は、無理をし続けると、呼吸から先に苦しくなるのだと。<br>だから、変わらなくていいんです。<br>変わるのは、本人が願った時だけ。<br>ただ、きっかけくらいは渡せるかもしれない。<br>そのくらいに思っています。</p>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>四本柱への案内</h2>
     <div class="eventbox">
       <h3>息道 -SOKUDOU-</h3>
-      <p>呼吸を通して、自分の感覚へ戻る道。体験と本編を開いています。</p>
-      <p style="margin:0; text-align:center;"><a class="btn-sub" href="sokudo.html">息道のページを見る</a></p>
+      <p>呼吸を通して、自分の感覚へ戻る道。<br>体験と本編を開いています。</p>
+      <p style="margin:0;"><a class="btn-sub" href="sokudo.html">息道のページを見る</a></p>
     </div>
     <div class="eventbox">
       <h3>殺陣道場</h3>
-      <p>舞台に立ち続けてきた殺陣師の道場。初めての方の体験から、上級のクラスまで。</p>
-      <p style="margin:0; text-align:center;"><a class="btn-sub" href="tate.html">殺陣道場のページを見る</a></p>
+      <p>舞台に立ち続けてきた殺陣師の道場。<br>初めての方の体験から、上級のクラスまで。</p>
+      <p style="margin:0;"><a class="btn-sub" href="tate.html">殺陣道場のページを見る</a></p>
     </div>
     <div class="eventbox">
       <h3>テーブル茶道</h3>
-      <p>正座不要、椅子に座って楽しむお点前体験。組み合わせやコラボレーションのご相談も受けています。</p>
-      <p style="margin:0; text-align:center;"><a class="btn-sub" href="tea.html">テーブル茶道のページを見る</a></p>
+      <p>正座不要、椅子に座って楽しむお点前体験。<br>組み合わせやコラボレーションのご相談も受けています。</p>
+      <p style="margin:0;"><a class="btn-sub" href="tea.html">テーブル茶道のページを見る</a></p>
     </div>
     <div class="eventbox">
       <h3>口伝数秘術 MY SOUL PASSCODE</h3>
-      <p>数字は、自分の設計図。鑑定と、読み方を学ぶ講座を開いています。</p>
-      <p style="margin:0; text-align:center;"><a class="btn-sub" href="passcode.html">口伝数秘術のページを見る</a></p>
+      <p>数字は、自分の設計図。<br>鑑定と、読み方を学ぶ講座を開いています。</p>
+      <p style="margin:0;"><a class="btn-sub" href="passcode.html">口伝数秘術のページを見る</a></p>
     </div>
   </div>
 </section>
 
-<section class="reveal">
+<section>
   <div class="wrap">
     <h2>お問い合わせ</h2>
-    <p>「何かが違う」もしそんな感覚が少しでもあるなら、その違和感を無理に消さなくて大丈夫です。来たくなった時は、いつでもどうぞ。ここで待っています。初めての方の見学・ご相談も歓迎しています。神奈川県西湘地区を拠点に活動中です。</p>
+    <p>「何かが違う」もしそんな感覚が少しでもあるなら、その違和感を無理に消さなくて大丈夫です。<br>来たくなった時は、いつでもどうぞ。<br>ここで待っています。<br>初めての方の見学・ご相談も歓迎しています。<br>神奈川県西湘地区を拠点に活動中です。</p>
     <p style="text-align:center;"><a class="btn" href="https://sites.google.com/view/wajinkai-wabunka/contact" target="_blank" rel="noopener">お問い合わせフォーム</a></p>
     <p style="text-align:center;"><a class="btn sub" href="https://lin.ee/tJDJseM" target="_blank" rel="noopener">公式LINEで連絡する</a></p>
   </div>
@@ -313,22 +320,5 @@ if (_toggle && _menu) {
 }
 </script>
 
-<script>
-(function(){
-  var els = document.querySelectorAll('.reveal');
-  function showAll(){ els.forEach(function(el){ el.classList.add('visible'); }); }
-  if(!('IntersectionObserver' in window)){ showAll(); return; }
-  var obs = new IntersectionObserver(function(entries){
-    entries.forEach(function(entry, i){
-      if(entry.isIntersecting){
-        setTimeout(function(){ entry.target.classList.add('visible'); }, i * 120);
-        obs.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.08 });
-  els.forEach(function(el){ obs.observe(el); });
-  setTimeout(showAll, 2500);
-})();
-</script>
 </body>
 </html>
