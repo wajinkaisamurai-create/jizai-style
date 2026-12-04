@@ -7,12 +7,12 @@
 <link rel="icon" href="images/rogo.jpg" type="image/jpeg">
 <style>
 :root{
---paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7;
+--paper:#f7f2e7; --ink:#2b2b26; --navy:#1d2a4a; --gold:#a8862f; --card:#fffdf7; --shu:#9e3b2e;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--paper);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.9;font-size:16px;}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px;}
-section{padding:44px 0;}
+section{padding:96px 0;}
 h2{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Shippori Mincho",serif;font-size:26px;color:var(--navy);line-height:1.5;margin-bottom:20px;}
 p{margin-bottom:14px;}
 .hero{padding:0 0 40px;}
@@ -21,26 +21,26 @@ p{margin-bottom:14px;}
 .hero-title .date{color:#fff;font-weight:bold;letter-spacing:.05em;text-shadow:0 1px 6px rgba(0,0,0,.5);}
 .hero-title h1{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Shippori Mincho",serif;font-size:32px;color:#fff;line-height:1.35;margin:10px 0 6px;text-shadow:0 1px 8px rgba(0,0,0,.55);}
 .hero-title .sub{color:#fff;font-size:16px;margin:0;text-shadow:0 1px 6px rgba(0,0,0,.5);}
-.hero-body{padding-top:26px;text-align:center;}
+.hero-body{padding-top:26px;text-align:left;}
 .btn{display:block;max-width:420px;margin:26px auto 6px;background:var(--navy);color:#fff;text-align:center;text-decoration:none;font-weight:bold;font-size:18px;padding:16px 20px;border-radius:999px;}
 .btn-note{text-align:center;font-size:13px;color:#666;}
 .sns{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px auto 0;width:100%;}
 .btn-sub{display:inline-block;border:2px solid var(--navy);color:var(--navy);background:transparent;text-align:center;text-decoration:none;font-weight:bold;font-size:15px;padding:9px 26px;border-radius:999px;}
 .ask li{margin:0 0 6px 1.2em;}
-.voice{border:2px solid var(--gold);background:var(--card);border-radius:12px;padding:24px 22px;}
+.voice{border:2px solid var(--gold);background:var(--card);border-radius:2px;padding:24px 22px;}
 .voice.quote{font-size:19px;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;color:var(--navy);}
 .voices{display:grid;gap:12px;margin-top:6px;}
 @media(min-width:640px){.voices{grid-template-columns:1fr 1fr;}}
-.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:14px 18px;box-shadow:0 2px 8px rgba(29,42,74,.06);}
+.vcard{background:var(--card);border-left:4px solid var(--gold);border-radius:2px;padding:14px 18px;}
 .vcard p{margin:0;font-size:15px;}
 .cards{display:grid;gap:18px;}
 @media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr);}}
-.card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(29,42,74,.08);}
+.card{background:var(--card);border-radius:2px;overflow:hidden;}
 .card img{width:100%;height:180px;object-fit:cover;display:block;}
 .card.body{padding:16px;}
 .card h3{color:var(--navy);font-size:18px;margin-bottom:8px;}
 .card p{font-size:14px;margin:0;}
-.overview{background:var(--card);border-radius:12px;padding:24px 22px;}
+.overview{background:var(--card);border-radius:2px;padding:24px 22px;}
 .overview dl{display:grid;grid-template-columns:5.5em 1fr;row-gap:10px;}
 .overview dt{color:var(--gold);font-weight:bold;}
 .overview dd{margin:0;}
@@ -116,7 +116,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:#777;}
 <p class="quote">「子どもを抱っこしたときに、身体がブレなくなった」</p>
 <p style="margin:0;">という日常生活での変化を伝えていただいたこともあります。</p>
 </div>
-<p style="margin-top:22px;">こちらは、マルシェでのサムライ体験や交流会のプチワークショップなど、短時間の体験の場で、呼吸法を体験した方々にいただいた声です。いただいた感想を、そのまま掲載しています。</p>
+<p style="margin-top:22px;">こちらは、マルシェでのサムライ体験や交流会のプチワークショップなど、短時間の体験の場で、呼吸法を体験した方々にいただいた声です。<br>いただいた感想を、そのまま掲載しています。</p>
 <div class="voices">
 <div class="vcard"><p>「しっかりと地面の上に立っていることを感じることができているように感じる」</p></div>
 <div class="vcard"><p>「これまで漠然と立っていたことを実感した」</p></div>
@@ -144,21 +144,21 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:#777;}
 <img src="images/yugawara-card-kokyu.jpg" alt="呼吸を感じる福田ひろし">
 <div class="body">
 <h3>01｜呼吸を感じる</h3>
-<p>まずは、自分自身の呼吸に意識を向けます。普段何気なく行っている呼吸を見つめ直し、身体とのつながりを感じていきます。</p>
+<p>まずは、自分自身の呼吸に意識を向けます。<br>普段何気なく行っている呼吸を見つめ直し、身体とのつながりを感じていきます。</p>
 </div>
 </div>
 <div class="card">
 <img src="images/yugawara-card-tachikata.jpg" alt="立ち方を見つめる福田ひろし">
 <div class="body">
 <h3>02｜立ち方を見つめる</h3>
-<p>身体の中心や重心を意識しながら、自然に立つ感覚を探ります。力を入れて姿勢を作るのではなく、身体がどのように支え合っているのかを感じてみましょう。</p>
+<p>身体の中心や重心を意識しながら、自然に立つ感覚を探ります。<br>力を入れて姿勢を作るのではなく、身体がどのように支え合っているのかを感じてみましょう。</p>
 </div>
 </div>
 <div class="card">
 <img src="images/yugawara-card-aruki.jpg" alt="歩き方を変えてみる（足元）">
 <div class="body">
 <h3>03｜歩き方を変えてみる</h3>
-<p>呼吸と身体の軸を意識しながら、実際に歩いてみます。いつもの歩き方と何が違うのか。自分自身の身体の感覚を確かめてみましょう。</p>
+<p>呼吸と身体の軸を意識しながら、実際に歩いてみます。<br>いつもの歩き方と何が違うのか。<br>自分自身の身体の感覚を確かめてみましょう。</p>
 </div>
 </div>
 </div>
@@ -171,7 +171,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:#777;}
 <!-- SECTION 05b イベント形式の案内 -->
 <section>
 <div class="wrap">
-<p>今回の体験会はイベント形式で、体感をさらに深めるミニゲーム風のワークも組み合わせて行います。息道について詳しくは、<a href="sokudo.html">息道のページ</a>をご覧ください。</p>
+<p>今回の体験会はイベント形式で、体感をさらに深めるミニゲーム風のワークも組み合わせて行います。<br>息道について詳しくは、<a href="sokudo.html">息道のページ</a>をご覧ください。</p>
 </div>
 </section>
 
